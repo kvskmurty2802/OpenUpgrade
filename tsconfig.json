@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/dependency-engine" },
+    { "path": "packages/ai-engine" },
+    { "path": "packages/executor" },
+    { "path": "packages/git-engine" },
+    { "path": "packages/github-engine" },
+    { "path": "packages/orchestrator" },
+    { "path": "packages/benchmark" },
+    { "path": "apps/cli" },
+    { "path": "apps/github-app" }
+  ]
+}

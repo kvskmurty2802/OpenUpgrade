@@ -1,0 +1,24 @@
+# Example OpenUpgrade configuration.
+# Copy to the root of the project you want to upgrade and adjust.
+# Every field is optional. See docs/configuration.md for the full reference.
+
+model:
+  # auto picks the first provider with credentials in the environment,
+  # then falls back to a local Ollama endpoint.
+  provider: auto
+  temperature: 0
+
+execution:
+  # Project commands always run in a disposable container.
+  provider: docker
+  image: node:22-bookworm-slim
+  memory: 2g
+
+upgrade:
+  # Hard ceiling on AI repair attempts after a failed validation.
+  maxRepairAttempts: 3
+  allowMajor: true
+  exclude:
+    # Packages you would rather upgrade by hand.
+    - react
+    - react-dom

@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in OpenUpgrade behaves incorrectly
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove API keys, tokens and repository names you cannot share from any output you paste.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you run, and what did OpenUpgrade do?
+      placeholder: 'openupgrade upgrade express --dry-run reported ...'
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Dependency being upgraded
+      placeholder: 'express 4.21.2 -> 5.1.0'
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Model provider
+      options:
+        - anthropic
+        - openai
+        - gemini
+        - ollama
+        - openai-compatible
+        - not applicable
+    validations:
+      required: true
+  - type: dropdown
+    id: executor
+    attributes:
+      label: Execution provider
+      options:
+        - docker
+        - local
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Node and OpenUpgrade versions
+      placeholder: 'node 22.11.0, openupgrade 0.1.0'
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output
+      description: Run with --verbose if you can. This is rendered as code, no backticks needed.
+      render: shell

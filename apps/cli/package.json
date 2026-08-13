@@ -1,0 +1,36 @@
+{
+  "name": "@openupgrade/cli",
+  "version": "0.0.0",
+  "private": true,
+  "description": "OpenUpgrade AI command line interface (commands land in Phase 10)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "openupgrade": "./dist/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "@openupgrade/ai-engine": "0.0.0",
+    "@openupgrade/benchmark": "0.0.0",
+    "@openupgrade/core": "0.0.0",
+    "@openupgrade/dependency-engine": "0.0.0",
+    "@openupgrade/executor": "0.0.0",
+    "@openupgrade/git-engine": "0.0.0",
+    "@openupgrade/github-engine": "0.0.0",
+    "@openupgrade/orchestrator": "0.0.0",
+    "commander": "^12.1.0"
+  }
+}

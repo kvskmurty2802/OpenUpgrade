@@ -1,0 +1,9 @@
+[
+  {
+    "id": "express-4-to-5",
+    "project": "fixtures/express-app",
+    "packageName": "express",
+    "fromVersion": "4.21.2",
+    "toVersion": "5.1.0"
+  }
+]

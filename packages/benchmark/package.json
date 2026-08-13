@@ -1,0 +1,29 @@
+{
+  "name": "@openupgrade/benchmark",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Benchmark harness measuring upgrade success across known migrations",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "@openupgrade/ai-engine": "0.0.0",
+    "@openupgrade/core": "0.0.0",
+    "@openupgrade/dependency-engine": "0.0.0",
+    "@openupgrade/executor": "0.0.0",
+    "@openupgrade/orchestrator": "0.0.0"
+  }
+}

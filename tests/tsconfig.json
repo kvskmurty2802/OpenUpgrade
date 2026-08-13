@@ -1,0 +1,24 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "declaration": false,
+    "declarationMap": false,
+    "noEmit": true,
+    "types": ["node"],
+    "baseUrl": "..",
+    "paths": {
+      "@openupgrade/core": ["packages/core/src/index.ts"],
+      "@openupgrade/dependency-engine": ["packages/dependency-engine/src/index.ts"],
+      "@openupgrade/ai-engine": ["packages/ai-engine/src/index.ts"],
+      "@openupgrade/executor": ["packages/executor/src/index.ts"],
+      "@openupgrade/git-engine": ["packages/git-engine/src/index.ts"],
+      "@openupgrade/github-engine": ["packages/github-engine/src/index.ts"],
+      "@openupgrade/orchestrator": ["packages/orchestrator/src/index.ts"],
+      "@openupgrade/benchmark": ["packages/benchmark/src/index.ts"],
+      "@openupgrade/cli": ["apps/cli/src/index.ts"],
+      "@openupgrade/github-app": ["apps/github-app/src/index.ts"]
+    }
+  },
+  "include": ["**/*.ts"]
+}

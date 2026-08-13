@@ -1,0 +1,14 @@
+{
+  "name": "benchmark-express-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express 4 fixture used by the OpenUpgrade benchmark",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

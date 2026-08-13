@@ -1,0 +1,25 @@
+{
+  "name": "@openupgrade/executor",
+  "version": "0.0.0",
+  "private": true,
+  "description": "ExecutionProvider abstraction and Docker sandbox (Phase 5)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "@openupgrade/core": "0.0.0"
+  }
+}

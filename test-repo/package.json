@@ -1,0 +1,29 @@
+{
+  "name": "openupgrade-test-repo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample Node.js/TypeScript project with deliberately outdated dependencies",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "packageManager": "npm@10.9.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "lodash": "^4.17.20",
+    "axios": "^0.27.2",
+    "chalk": "^4.1.0",
+    "dotenv": "^8.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.5",
+    "@types/express": "^4.17.13",
+    "@types/node": "^18.19.0"
+  }
+}

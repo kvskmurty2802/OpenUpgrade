@@ -1,0 +1,12 @@
+dist
+coverage
+node_modules
+package-lock.json
+
+# Specification documents, kept verbatim as authored
+claude.md
+plan.md
+
+# Sample projects with deliberately outdated dependencies
+test-repo
+benchmarks/fixtures

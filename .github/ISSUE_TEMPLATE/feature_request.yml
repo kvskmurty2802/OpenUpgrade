@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a capability for OpenUpgrade
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What upgrade or workflow does OpenUpgrade handle badly today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - dependency analysis
+        - migration intelligence
+        - AI agent and tools
+        - sandbox and validation
+        - git and GitHub
+        - CLI
+        - GitHub App
+        - benchmark
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
